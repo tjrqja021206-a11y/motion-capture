@@ -2,6 +2,9 @@
 
 동작 영상에서 YOLO Pose로 뽑은 스켈레톤(Keypoint) CSV 데이터입니다.
 
+- 이 데이터로 학습하고 평가한 코드: [subject10](https://github.com/tjrqja021206-a11y/subject10)
+- 학습한 모델을 쓴 웹 서비스: [ai_dash](https://github.com/tjrqja021206-a11y/ai_dash)
+
 ## 파일 이름 규칙
 
 `S01_A001_T01` = **S**ubject(사람) · **A**ction(동작) · **T**ake(촬영)
