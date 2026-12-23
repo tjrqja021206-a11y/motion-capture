@@ -65,7 +65,7 @@ data/motion_capture_keypoints/
 
 ## 스켈레톤 다시 만들기
 
-스크립트는 `subject10_pose_action` 프로젝트 안에서 실행합니다
+스크립트는 [ai_dash](https://github.com/tjrqja021206-a11y/ai_dash)의 `training` 폴더에서 실행합니다
 (그 프로젝트의 `src/`, `scripts/26_extract_keypoint_dataset.py`, `yolo11n-pose.pt`를 사용).
 영상은 `data/motion_capture/S01/`에 둡니다.
 
